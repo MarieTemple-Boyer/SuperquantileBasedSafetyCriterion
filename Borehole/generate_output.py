@@ -4,7 +4,7 @@ import pickle
 import openturns as ot
 import numpy as np
 
-SAMPLE_SIZE = 10**8
+SAMPLE_SIZE = 10**7
 
 FILENAME = 'borehole.pkl'
 

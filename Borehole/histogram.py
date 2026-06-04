@@ -8,7 +8,7 @@ from superquantile import superquantile
 
 FILENAME = 'borehole.pkl'
 
-SAMPLE_SIZE = 10**2
+SAMPLE_SIZE = 5*10**4
 ALPHA = 2*10**(-2)
 
 BETA = 10**(-2)
